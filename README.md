@@ -3,7 +3,7 @@
 The "MR24HPC1 24GHz mmWave Sensor Human Static Presence Module Lite" from Seeed Studio has a 5m range.  
 
 > [!IMPORTANT]
-> The board must be powered by 5V. However, the RX/TX and GPIO signals are 3.3V (I checked this with an oscilloscope), so it _can_ be used safely with 3.3V microcontrollers. There is no mention of the board's RX input not being 5V tolerant. But to be safe, put a 10k resistor between the 5V MCU's TX output and the MR24HPC1's RX input to limit the current through the protection diodes.
+> The board must be powered by 5V. However, the RX/TX and GPIO signals are 3.3V (I checked this with an oscilloscope), so it _can_ be used safely with 3.3V microcontrollers. There is no mention of the board's RX input not being 5V tolerant. But to be safe, if you are using a 5V MCU, put a 10k resistor between the 5V MCU's TX output and the MR24HPC1's RX input to limit the current through the protection diodes.
 
 Serial communications uses a proprietary binary protocol at a fixed speed of 115200 baud with the usual TX and RX pins. 
 
